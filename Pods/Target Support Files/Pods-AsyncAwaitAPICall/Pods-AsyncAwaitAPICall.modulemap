@@ -1,0 +1,6 @@
+framework module Pods_AsyncAwaitAPICall {
+  umbrella header "Pods-AsyncAwaitAPICall-umbrella.h"
+
+  export *
+  module * { export * }
+}
